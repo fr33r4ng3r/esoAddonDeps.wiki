@@ -17,6 +17,7 @@ This does not replace Minion, nor does it serve the same function.  This tool le
 ## Overview
 
 [[images/overview.png]]
+[zoom](images/overview.png)
 
 ## Getting started
 
