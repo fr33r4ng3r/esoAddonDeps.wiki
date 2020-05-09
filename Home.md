@@ -79,7 +79,7 @@ The following warning is displayed first.  Click OK to delete the selected embed
 
 [[images/delete_warning.png]]
 
-## Licence
+## License
 
 Copyright 2020 fr33r4ng3r
 
