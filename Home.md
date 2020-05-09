@@ -32,6 +32,8 @@ Click the *Browse* button and choose the folder where your addons are located.  
 ### Libraries Panel
 
 [[images/libs_panel.png]]
+[edit] LibAsyc is listed twice because there are 2 different versions in different folders.
+
 
 Hovering over a library will show a larger list of the folder(s) in which it's located as a tooltip
 
