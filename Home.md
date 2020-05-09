@@ -2,7 +2,7 @@
 
 ## Latest Version
 
-BETA 1.4.2 
+BETA 1.4.2 [Windows Download](https://github.com/fr33r4ng3r/esoAddonDeps/releases/download/1.4.2/esoAddonDeps-1.4.2.msi)
 
 ## Disclaimer
 
@@ -26,30 +26,38 @@ Click the *Browse* button and choose the folder where your addons are located.  
 ## Features
 
 ### Please maximize the windows and resize the columns to suite your needs
+
 [[images/drag_me.png]]
 
 ### Libraries Panel
+
 [[images/libs_panel.png]]
 
 Hovering over a library will show a larger list of the folder(s) in which it's located as a tooltip
+
 [[images/tooltip.png]]
 
 ### Addons Panel
+
 The list of addons shows the missing required and optional dependencies in red.
 
 [[images/missing_libs.png]]
 
 Selecting a Library in the libraries panel with highlight all the addons that use it in yellow in the addons panel
+
 [[images/selected_row.png]]
 
 ### Looks forward and backwards in time
+
 The current release is selected, but for curiosity, the previous (or next releases) can be chosen from the dropdown.
+
 [[images/releases.png]]
 
 ## Actions
 
->>> (BETA WARNING!  USE THESE AT YOUR OWN RISK) <<<
-**Please be sure the backup your addons folder first**
+>>> (BETA WARNING!  USE THESE AT YOUR OWN RISK)
+
+**PLEASE BE SURE TO BACKUP YOUR ADDONS FOLDER FIRST**
 
 ### Compress
 
