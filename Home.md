@@ -1,8 +1,8 @@
-# Welcome to the esoAddonDeps wiki!
+# ESO AddOn Dependency Analyser
 
 ## Latest Version
 
-BETA 1.4.2 [Windows Download](https://github.com/fr33r4ng3r/esoAddonDeps/releases/download/1.4.2/esoAddonDeps-1.4.2.msi)
+* BETA 1.4.2 - [Windows Download](https://github.com/fr33r4ng3r/esoAddonDeps/releases/download/1.4.2/esoAddonDeps-1.4.2.msi)
 
 ## Disclaimer
 
