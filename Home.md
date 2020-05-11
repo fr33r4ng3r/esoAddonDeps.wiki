@@ -25,7 +25,7 @@ Click the *Browse* button and choose the folder where your addons are located.  
 
 ## Features
 
-### Please maximize the windows and resize the columns to suite your needs
+### Please maximize the window and resize the columns to suite your needs
 
 [[images/drag_me.png]]
 
