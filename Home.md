@@ -2,7 +2,7 @@
 
 ## Latest Version
 
-* BETA 1.4.3 - [Windows Download](https://github.com/fr33r4ng3r/esoAddonDeps/releases/download/1.4.3/esoAddonDeps-1.4.3.msi)
+* BETA 1.5.1 - [Windows Download](https://github.com/fr33r4ng3r/esoAddonDeps/releases/download/1.5.1/esoAddonDeps-1.5.1.msi)
 
 ## Disclaimer
 
